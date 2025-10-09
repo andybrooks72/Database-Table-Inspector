@@ -1,0 +1,206 @@
+# Copyright (C) 2024 Database Table Inspector
+# This file is distributed under the same license as the Database Table Inspector package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Database Table Inspector 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/database-table-inspector\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: database-table-inspector\n"
+
+#. Plugin Name of the plugin
+msgid "Database Table Inspector"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://example.com/database-table-inspector"
+msgstr ""
+
+#. Description of the plugin
+msgid "Analyze WordPress database tables to identify unused tables and their associated plugins for safe cleanup."
+msgstr ""
+
+#. Author of the plugin
+msgid "Your Name"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://example.com"
+msgstr ""
+
+msgid "Database Table Inspector"
+msgstr ""
+
+msgid "DB Inspector"
+msgstr ""
+
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+msgid "Database Summary"
+msgstr ""
+
+msgid "Table Prefix:"
+msgstr ""
+
+msgid "Total Tables:"
+msgstr ""
+
+msgid "Core Tables:"
+msgstr ""
+
+msgid "Plugin Tables:"
+msgstr ""
+
+msgid "Unknown Tables:"
+msgstr ""
+
+msgid "Plugin Tables"
+msgstr ""
+
+msgid "tables"
+msgstr ""
+
+msgid "Table Name"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Rows"
+msgstr ""
+
+msgid "Created"
+msgstr ""
+
+msgid "Usage Status"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "In Use"
+msgstr ""
+
+msgid "Found in %d file(s)"
+msgstr ""
+
+msgid "Potentially Unused"
+msgstr ""
+
+msgid "Searched %d files"
+msgstr ""
+
+msgid "View Details"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Unknown Tables"
+msgstr ""
+
+msgid "No plugin tables found. All tables appear to be core WordPress tables."
+msgstr ""
+
+msgid "Table Details"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "Processing..."
+msgstr ""
+
+msgid "Are you sure you want to delete this table? This action cannot be undone."
+msgstr ""
+
+msgid "Deleting..."
+msgstr ""
+
+msgid "Table deleted successfully."
+msgstr ""
+
+msgid "Error deleting table."
+msgstr ""
+
+msgid "Insufficient permissions."
+msgstr ""
+
+msgid "Invalid table name."
+msgstr ""
+
+msgid "Cannot delete core WordPress tables."
+msgstr ""
+
+msgid "Table does not exist."
+msgstr ""
+
+msgid "Failed to delete table."
+msgstr ""
+
+msgid "Error loading table details."
+msgstr ""
+
+msgid "Table Info"
+msgstr ""
+
+msgid "Usage Info"
+msgstr ""
+
+msgid "Lines:"
+msgstr ""
+
+msgid "loading"
+msgstr ""
+
+msgid "error"
+msgstr ""
+
+msgid "success"
+msgstr ""
+
+msgid "warning"
+msgstr ""
+
+msgid "info"
+msgstr ""
+
+msgid "Table Name"
+msgstr ""
+
+msgid "Table Size"
+msgstr ""
+
+msgid "Row Count"
+msgstr ""
+
+msgid "Created Date"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "In Use"
+msgstr ""
+
+msgid "Found in %d file(s)"
+msgstr ""
+
+msgid "Potentially Unused"
+msgstr ""
+
+msgid "Searched %d files"
+msgstr ""
+
+msgid "Lines:"
+msgstr ""
